@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Node.js
+node_modules/
+dist/
+.next/
+.env.local
+
+# DB
+*.sqlite3
+*.db
+alembic/versions/
+
+# Misc
+.DS_Store
+*.log
+coverage/
+htmlcov/
